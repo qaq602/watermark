@@ -1,0 +1,67 @@
+{
+  "commit": "5e8ec10779c1a1cad875d60d10c55a6e8e4255bf",
+  "byte_identical": true,
+  "files": [
+    {
+      "vendored": "vendor/baseline/watermark_core/__init__.py",
+      "source": "baseline/watermark_core/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "vendored": "vendor/baseline/watermark_core/bits.py",
+      "source": "baseline/watermark_core/bits.py",
+      "sha256": "a818ce09024ff5157a3bdad0b6fb7321c4b2cc24e215fe22f69b47f306b67a64"
+    },
+    {
+      "vendored": "vendor/baseline/watermark_core/prc5.py",
+      "source": "baseline/watermark_core/prc5.py",
+      "sha256": "3b8b01ae337adc13dba27deb2dfba893c30547b29083d859fe07c776cafb3ac9"
+    },
+    {
+      "vendored": "vendor/baseline/watermark_core/prc_primitives.py",
+      "source": "baseline/watermark_core/prc_primitives.py",
+      "sha256": "45bdacd9268dcb55038f0ccd90971db01d889cce01c5c19e0e4fd8217cf0e83f"
+    },
+    {
+      "vendored": "vendor/baseline/watermark_core/ring.py",
+      "source": "baseline/watermark_core/ring.py",
+      "sha256": "24e5d1d861a7fe67eec7f5ca56d4fe3b599083ea12a1a8000d067f171db827b3"
+    },
+    {
+      "vendored": "vendor/prc_receiver.py",
+      "source": "prc_receiver.py",
+      "sha256": "3cd302d2387a318a9e863188357910033c3de0887b7a3080dc6308d0aa1e2942"
+    },
+    {
+      "vendored": "vendor/prc_seed_likelihood.py",
+      "source": "prc_seed_likelihood.py",
+      "sha256": "53bf3300aaeb640f6c1c3648d2e73d80a8912ca1613b28d7863d9e3e68e8a732"
+    },
+    {
+      "vendored": "vendor/sis_rpph/__init__.py",
+      "source": "sis_rpph/__init__.py",
+      "sha256": "d8259b6fae6ff748f394d2202479848a29e4069bc11263a21dc101a2f42e2637"
+    },
+    {
+      "vendored": "vendor/sis_rpph/bits.py",
+      "source": "sis_rpph/bits.py",
+      "sha256": "a818ce09024ff5157a3bdad0b6fb7321c4b2cc24e215fe22f69b47f306b67a64"
+    },
+    {
+      "vendored": "vendor/sis_rpph/module_sis.py",
+      "source": "sis_rpph/module_sis.py",
+      "sha256": "c5fca17910755fd63b16b8d1a0761d73a0874ef2dadb402e8902ba8c4eb02fe9"
+    },
+    {
+      "vendored": "vendor/sis_rpph/rpph.py",
+      "source": "sis_rpph/rpph.py",
+      "sha256": "12adfdf411f6ce3a31ea883f449166ab151f06d64ab565e3239b0d276ed26c40"
+    },
+    {
+      "vendored": "vendor/token_protocol.py",
+      "source": "token_protocol.py",
+      "sha256": "4210942a1ee6d2cada7e65ceb616b908862bb2d257a5a4dcc1eab10e13f0cc32"
+    }
+  ]
+}
+

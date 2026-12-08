@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-16",
+  "source_commit": "d38be30351280e088f63a9d42982cae3a8791428",
+  "unit_tests": {
+    "total": 73,
+    "passed": 72,
+    "skipped": 1,
+    "failed": 0,
+    "skip_reason": "Prebuilt 40000-prompt dataset is intentionally not bundled; generate with benchmark.py build",
+    "api_tests_use_mock_responses": true
+  },
+  "cpu_protocol_fixture": {
+    "scope": "SYNTHETIC BYTE FIXTURE: no model loaded",
+    "sample_errors": 0,
+    "cases_tested": 22,
+    "required_expectation_failures": 0,
+    "all_required_checks_passed": true
+  },
+  "source_comparison_self_checks": [
+    {
+      "input_type": "directory",
+      "matched_files": 26
+    },
+    {
+      "input_type": "ZIP",
+      "matched_files": 26
+    }
+  ],
+  "all_python_files_parse": true,
+  "real_deepseek_api_called": false,
+  "api_key_provided": false,
+  "live_qwen_tokenizer_tested": false,
+  "real_model_benchmark_run": false,
+  "uploaded_zip_revision_verified": false,
+  "unchanged_crypto_primitives": [
+    "vendor/",
+    "prc_receiver_diagnostics.py"
+  ],
+  "notes": [
+    "New setup, tokenizer loader and receiver input validation were audited; underlying RPPH/BCH/PRC vendor arithmetic is unchanged",
+    "No live model success rate is measured by these checks",
+    "Original uploaded ZIP remains unreadable due to transfer limit; this release is based on the known GitHub source"
+  ],
+  "directory_layout": {
+    "api_directory": "watermark_deepseek",
+    "original_qwen_directory": "module_sis_benchmark",
+    "original_qwen_source_commit": "d38be30351280e088f63a9d42982cae3a8791428",
+    "original_qwen_tree_sha": "c626173aa45c0a3d61174d9f240d23f1cf16c700",
+    "copied_directory_regression_tests": {
+      "total": 73,
+      "passed": 72,
+      "skipped": 1,
+      "failed": 0,
+      "skip_reason": "Prebuilt 40000-prompt dataset is intentionally not bundled; generate with benchmark.py build",
+      "api_tests_use_mock_responses": true
+    }
+  },
+  "audited_release_base": "a9bd85b81426e0fde9598db658a8690e2cdcc9c3",
+  "post_report_write_change_checks": {
+    "test_module": "test_benchmark",
+    "total": 10,
+    "passed": 9,
+    "skipped": 1,
+    "failed": 0
+  },
+  "cli_workflow": {
+    "passed": true,
+    "fresh_directory_with_spaces_and_chinese": true,
+    "real_transformers_AutoTokenizer_used": true,
+    "tokenizer_assets": "Locally constructed byte-level BPE fixture, NOT original Qwen assets",
+    "all_HTTP_intercepted": true,
+    "operations": [
+      "doctor before setup",
+      "configure without model files",
+      "setup with tokenizer-only assets",
+      "repeat setup without key regeneration",
+      "doctor after setup",
+      "single generation with relative API config from another cwd",
+      "receiver verify",
+      "render without local settings",
+      "BOM JSONL batch",
+      "benchmark build/positive/unmarked generation",
+      "all six benchmark modules",
+      "resume without duplicate records",
+      "report generation",
+      "full_test controlled perturbations"
+    ]
+  },
+  "runtime_versions": {
+    "numpy": "2.3.5",
+    "cryptography": "50.0.0",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2"
+  },
+  "pytorch_installed_in_audit_environment": false,
+  "packaging": {
+    "blank_deepseek_local_json_in_release_zip": true,
+    "source_git_tracks_only_template": true,
+    "credentials_and_outputs_excluded": true,
+    "package_manifest_with_sha256": true
+  },
+  "manual_rpph_feature_tool": {
+    "specialized_tests": 7,
+    "passed": 7,
+    "post_metadata_change_checks_passed": 7,
+    "no_api_calls": true,
+    "no_private_key_file": true,
+    "reference_digest_source": "received PRC/BCH payload authenticated with trusted Ed25519 public key",
+    "cli_fixture_checks": {
+      "scope": "CPU BYTE FIXTURE ONLY; not actual DeepSeek/Qwen text",
+      "component_cases": [
+        {
+          "actual_flipped_bits": 0,
+          "within_radius": true,
+          "recovery_returned_mask": true,
+          "exact_feature_recovery": true
+        },
+        {
+          "actual_flipped_bits": 1,
+          "within_radius": true,
+          "recovery_returned_mask": true,
+          "exact_feature_recovery": true
+        },
+        {
+          "actual_flipped_bits": 18,
+          "within_radius": true,
+          "recovery_returned_mask": true,
+          "exact_feature_recovery": true
+        },
+        {
+          "actual_flipped_bits": 19,
+          "within_radius": false,
+          "recovery_returned_mask": false,
+          "exact_feature_recovery": false
+        }
+      ],
+      "integrated_accepted": true,
+      "auth_fields_unchanged": true,
+      "API_called": false,
+      "private_key_file_available_to_tool": false
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "repository": "qaq602/Test",
+  "source_branch": "module-sis-chain-chatgpt-api",
+  "source_commit": "d38be30351280e088f63a9d42982cae3a8791428",
+  "uploaded_zip_directly_read": false,
+  "uploaded_zip_matches_repository_revision": null,
+  "reason": "Upload exceeds 32 MiB transfer limit",
+  "code_files": {
+    "benchmark.py": {
+      "normalized_sha256": "6f29928ba15adfb8aca1f386f44c96062ee1e6288c86b0e598a66d8fa2441fdc"
+    },
+    "benchmark_data.py": {
+      "normalized_sha256": "0a65e8147f7aa28d7c184f18494ab4f5fc65fb295fda739854ece06c20190a38"
+    },
+    "benchmark_report.py": {
+      "normalized_sha256": "823bfd30709f94f8d556720143ce04787b13d817d869d688c8bea3f1ff552079"
+    },
+    "benchmark_suite.py": {
+      "normalized_sha256": "97b8a16e8fb57d56991282e7c57a943290735c588b79aba2d4a42457eb8b4311"
+    },
+    "bootstrap.py": {
+      "normalized_sha256": "e005384a3736f04af0c32f4c76bdab27db549b4f4cc0be31133a2c89b2bdda7f"
+    },
+    "chain_watermark.py": {
+      "normalized_sha256": "237f4d3bebddc51dffb0abc01454bab401274e5989cdb419b240c9d4e8efd35e"
+    },
+    "experiment.py": {
+      "normalized_sha256": "775ae80884f3228d782d806fbe785774c3a79205733bebbd82232d6d963f285c"
+    },
+    "full_test.py": {
+      "normalized_sha256": "e3b12804f4e985816cf4066100bc54a69211159e26e61c9492891a8234a9ff14"
+    },
+    "hidden_tail.py": {
+      "normalized_sha256": "045d016bf1b3108a5eb3b91e5a45d55d59ccad176a0a6b2054ebb04e1a713a65"
+    },
+    "local.py": {
+      "normalized_sha256": "d25c909602625489d8729eaa5fd46414805bce76baa9db88e7cfdc0455198507"
+    },
+    "prc_receiver_diagnostics.py": {
+      "normalized_sha256": "f0f17eb152f9dabdb582a3d118d3864e8004de60b5488a62cafbda22f4df294b"
+    },
+    "qwen_adapter.py": {
+      "normalized_sha256": "96d3bcb70fc177da07f1c73e70c2e8833af45493b4f61041f94201a20522e8a8"
+    },
+    "test_benchmark.py": {
+      "normalized_sha256": "0ab058606f9938d22f02c5937d5df5380f6d24a2549af614c1cc49b19d04b2aa"
+    },
+    "test_chain_watermark.py": {
+      "normalized_sha256": "3299084605f7c73d79cfaa92c83eb771469ce8bd59c1a476b99e2f1140cdb782"
+    },
+    "vendor/baseline/watermark_core/__init__.py": {
+      "normalized_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "vendor/baseline/watermark_core/bits.py": {
+      "normalized_sha256": "a818ce09024ff5157a3bdad0b6fb7321c4b2cc24e215fe22f69b47f306b67a64"
+    },
+    "vendor/baseline/watermark_core/prc5.py": {
+      "normalized_sha256": "3b8b01ae337adc13dba27deb2dfba893c30547b29083d859fe07c776cafb3ac9"
+    },
+    "vendor/baseline/watermark_core/prc_primitives.py": {
+      "normalized_sha256": "45bdacd9268dcb55038f0ccd90971db01d889cce01c5c19e0e4fd8217cf0e83f"
+    },
+    "vendor/baseline/watermark_core/ring.py": {
+      "normalized_sha256": "24e5d1d861a7fe67eec7f5ca56d4fe3b599083ea12a1a8000d067f171db827b3"
+    },
+    "vendor/prc_receiver.py": {
+      "normalized_sha256": "3cd302d2387a318a9e863188357910033c3de0887b7a3080dc6308d0aa1e2942"
+    },
+    "vendor/prc_seed_likelihood.py": {
+      "normalized_sha256": "53bf3300aaeb640f6c1c3648d2e73d80a8912ca1613b28d7863d9e3e68e8a732"
+    },
+    "vendor/sis_rpph/__init__.py": {
+      "normalized_sha256": "d8259b6fae6ff748f394d2202479848a29e4069bc11263a21dc101a2f42e2637"
+    },
+    "vendor/sis_rpph/bits.py": {
+      "normalized_sha256": "a818ce09024ff5157a3bdad0b6fb7321c4b2cc24e215fe22f69b47f306b67a64"
+    },
+    "vendor/sis_rpph/module_sis.py": {
+      "normalized_sha256": "c5fca17910755fd63b16b8d1a0761d73a0874ef2dadb402e8902ba8c4eb02fe9"
+    },
+    "vendor/sis_rpph/rpph.py": {
+      "normalized_sha256": "12adfdf411f6ce3a31ea883f449166ab151f06d64ab565e3239b0d276ed26c40"
+    },
+    "vendor/token_protocol.py": {
+      "normalized_sha256": "4210942a1ee6d2cada7e65ceb616b908862bb2d257a5a4dcc1eab10e13f0cc32"
+    }
+  }
+}
